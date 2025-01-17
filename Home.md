@@ -1,4 +1,4 @@
-Welcome to the NET150-Tech-Journals wiki!
+Millers Net150 Tech Journals
 
 Lab 1-1: Network Connectivity Testing
 
