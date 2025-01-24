@@ -26,3 +26,5 @@ Lab Questions:
 How do you deploy workstations and switches in Packet Tracer? The tab in the bottom left lets you deploy devices.
 How do connect these devices with cables? In the bottom left there is a lightning bolt. Select that and then select the kind of cable you need, then click on a device to connect it with a cable, select what kind of connection you want, and then click on another device to connect them.
 How do you access the command-line terminal on a Packet Tracer PC? Click on the PC, go to desktop, then open command prompt.
+
+*Lab 2-2: 
