@@ -1,6 +1,6 @@
 Millers Net150 Tech Journals
 -
-Lab 1-1: Network Connectivity Testing
+* Lab 1-1: Network Connectivity Testing
 -
 Summary: I learned some new useful commands used in the command line for testing network connectivity.
 
@@ -14,7 +14,7 @@ Problems/Troubleshooting: I did not have any problems completing this lab it was
 
 Lab Questions: None that I could find that were not answered in my lab submission, and were only for the tech journal.
 
-Lab 2-1: Intro to Packet Tracer
+* Lab 2-1: Intro to Packet Tracer
 -
 Summary: I set up a network in a virtual environment and pinged a computer from another computer I had set up.
 
