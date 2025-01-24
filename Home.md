@@ -7,6 +7,7 @@ Summary: I learned some new useful commands used in the command line for testing
 Useful Commands:
 ping <ip> - pings an ip
 ipconfig - shows you your windows ip configuration
+ipconfig /all - shows more information
 tracert <ip> - reports each router between your workstation and the chosen ip
 nslookup - queries the DNS (Domain Name System) for information about domain names and ips.
 
@@ -27,4 +28,16 @@ How do you deploy workstations and switches in Packet Tracer? The tab in the bot
 How do connect these devices with cables? In the bottom left there is a lightning bolt. Select that and then select the kind of cable you need, then click on a device to connect it with a cable, select what kind of connection you want, and then click on another device to connect them.
 How do you access the command-line terminal on a Packet Tracer PC? Click on the PC, go to desktop, then open command prompt.
 
-*Lab 2-2: 
+*Lab 2-2: Observing LAN Activity
+-
+Summary: I learned how to ping different ip addresses and find their MAC addresses using wireshark.
+
+Useful commands: The only commands I used were ipconfig /all and ping which I have covered before.
+
+Problems/Troubleshooting: I did not run into any problems with this lab it was all very straightforeward.
+
+Lab Questions:
+What is a MAC address and what are its components? A MAC address is a 12 digit hexadecimal number associated with a device on a network. The first six digits represent the manufacturer of the device. The last six digits are a unique identifier for the device on the network.
+How to get a MAC address? Open the command prompt and type ipconfig /all.
+What is Wireshark? Wireshark is a tool that analyzes network traffic.
+How to find a protocol in Wireshark? Use the display toolbar to type the name of the protocol you need to find.
