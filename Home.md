@@ -5,6 +5,7 @@ Millers Net150 Tech Journals
 Summary: I learned some new useful commands used in the command line for testing network connectivity.
 
 Useful Commands:
+(Windows terminal)
 ping <ip> - pings an ip
 ipconfig - shows you your windows ip configuration
 ipconfig /all - shows more information
@@ -30,14 +31,28 @@ How do you access the command-line terminal on a Packet Tracer PC? Click on the 
 
 *Lab 2-2: Observing LAN Activity
 -
-Summary: I learned how to ping different ip addresses and find their MAC addresses using wireshark.
+Summary: I learned how to ping different ip addresses and find their MAC addresses using Wireshark.
 
 Useful commands: The only commands I used were ipconfig /all and ping which I have covered before.
 
-Problems/Troubleshooting: I did not run into any problems with this lab it was all very straightforeward.
+Problems/Troubleshooting: I did not run into any problems with this lab it was all very straightforward.
 
 Lab Questions:
 What is a MAC address and what are its components? A MAC address is a 12 digit hexadecimal number associated with a device on a network. The first six digits represent the manufacturer of the device. The last six digits are a unique identifier for the device on the network.
 How to get a MAC address? Open the command prompt and type ipconfig /all.
 What is Wireshark? Wireshark is a tool that analyzes network traffic.
 How to find a protocol in Wireshark? Use the display toolbar to type the name of the protocol you need to find.
+
+*Lab 3-1 ARP Observation
+-
+Summary: I learned how to ping another computer on my LAN for it's MAC address and find it using Wireshark.
+
+Useful Commands:
+(Linux Terminal)
+sudo <command> - Forces the computer to execute the command as a superuser, making some commands work that would not work otherwise.
+ip -s -s neigh flush all - Clears the computers ARP cache.
+arp -d - Supposed to also clear the ARP cache but did not work for me.
+
+Problems/Troubleshooting: To find the info of captured packets in Wireshark (containing the MAC address) press the blue arrow on the apply display filter box. To apply a display filter, click on the apply a display filter box and write the name of the protocol you want to filter, then hit the arrow.
+
+Lab Questions: To dump your ARP cache in Linux type the command ip -s -s neigh flush all.
