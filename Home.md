@@ -14,7 +14,8 @@ nslookup - queries the DNS (Domain Name System) for information about domain nam
 
 Problems/Troubleshooting: I did not have any problems completing this lab it was very straightforward.
 
-Lab Questions: None that I could find that were not answered in my lab submission, and were only for the tech journal.
+Lab Questions: 
+None that I could find that were not answered in my lab submission, and were only for the tech journal.
 
 *Lab 2-1: Intro to Packet Tracer
 -
@@ -55,4 +56,16 @@ arp -d - Supposed to also clear the ARP cache but did not work for me.
 
 Problems/Troubleshooting: To find the info of captured packets in Wireshark (containing the MAC address) press the blue arrow on the apply display filter box. To apply a display filter, click on the apply a display filter box and write the name of the protocol you want to filter, then hit the arrow.
 
-Lab Questions: To dump your ARP cache in Linux type the command ip -s -s neigh flush all.
+Lab Questions: 
+How do you dump your ARP cache? To dump your ARP cache in Linux type the command ip -s -s neigh flush all.
+
+*Lab 3-2 Exploring Broadcast Domains
+-
+Summary: In this lab I tried to use a real computer and not a VM to ping real IP addresses. I ran into some difficulty with this because the computers I was trying to ping had firewalls installed that blocked my ping request.
+
+Useful Commands: I did not learn any new commands for this lab, I only used ping and ipconfig.
+
+Problems/Troubleshooting: The lab asked me to ping a partners computer and capture their MAC address. I was unable to do this due to the firewalls installed on their computer. There was no way for me to fix this because I do not have the admin credentials needed to turn off the firewall.
+
+Lab Questions: 
+What is ARP? ARP stands for "address resolution protocol". It is a layer 2 protocol used for connecting a host IP address to a specific fixed physical machines mac address in the LAN (Local Area Network).
