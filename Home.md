@@ -82,7 +82,7 @@ Lab Questions: None that I could find in the lab instructions.
 
 *Lab 4-2 Simple Routing Lab
 -
-Summary: 
+Summary: In this lab I configured a network in packet tracer and made several end devices ping each other.
 
 Useful Commands: To assign a default gateway to a pc in packet tracer click on the pc>config>settings>default gateway
 
@@ -95,10 +95,11 @@ How do you set which types of packets you want to see in Simulation Mode? simula
 
 *Lab 4-3 Simple 2 Network Packet Tracer Lab
 -
-Summary: 
+Summary: In this lab I set up two networks in packet tracer connected by a router and made them ping each other.
 
-Useful Commands: 
+Useful Commands: I did not learn any new useful commands for this lab.
 
-Problems/Troubleshooting: 
+Problems/Troubleshooting: I had trouble pinging the server from the laptop. To fix this problem I realized that I had not turned the router on so I turned it on and then it worked.
 
 Lab Questions: 
+To use simulation mode make sure that you have selected "show all/none" or edit your desired filters because if you don't when you press play it will not capture anything.
