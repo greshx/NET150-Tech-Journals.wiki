@@ -72,4 +72,33 @@ What is ARP? ARP stands for "address resolution protocol". It is a layer 2 proto
 
 *Lab 4-1 Observing ARP in Packet Tracer
 -
+Summary: I used packet tracer to configure 4 pcs with ip addresses and connect them to a switch. I made sure everything worked by pinging each pc from each other and making the switch show me each ip address connected to it and their ports.
+
+Useful Commands: To assign an IP to a pc in packet tracer click on the pc>config>FastEthernet0>IPv4 address. 
+
+Problems/Troubleshooting: I did not run into any problems during this lab it was very straightforward.
+
+Lab Questions: None that I could find in the lab instructions.
+
+*Lab 4-2 Simple Routing Lab
+-
 Summary: 
+
+Useful Commands: To assign a default gateway to a pc in packet tracer click on the pc>config>settings>default gateway
+
+Problems/Troubleshooting: I did not run into any problems during this lab everything worked the first time.
+
+Lab Questions: 
+How do you set the gateway address on a workstation in Packet Tracer? pc>config>settings>default gateway.
+How do you set the IP and subnet mask on different interfaces of a multilayer switch? Click on the switch>config>(desired interface)>IPv4 address. To set different IPs, click on different interfaces.
+How do you set which types of packets you want to see in Simulation Mode? simulation>show all/none>edit filters>check desired box
+
+*Lab 4-3 Simple 2 Network Packet Tracer Lab
+-
+Summary: 
+
+Useful Commands: 
+
+Problems/Troubleshooting: 
+
+Lab Questions: 
