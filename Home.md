@@ -69,3 +69,7 @@ Problems/Troubleshooting: The lab asked me to ping a partners computer and captu
 
 Lab Questions: 
 What is ARP? ARP stands for "address resolution protocol". It is a layer 2 protocol used for connecting a host IP address to a specific fixed physical machines mac address in the LAN (Local Area Network).
+
+*Lab 4-1 Observing ARP in Packet Tracer
+-
+Summary: 
