@@ -103,3 +103,14 @@ Problems/Troubleshooting: I had trouble pinging the server from the laptop. To f
 
 Lab Questions: 
 To use simulation mode make sure that you have selected "show all/none" or edit your desired filters because if you don't when you press play it will not capture anything.
+
+*Lab 5-1 Routing Class Lab
+-
+Summary: In this lab I configured a network in Packet Tracer. Then I used a sniffer to detect packets going from one PC on the network to a different PC with a different default gateway.
+
+Useful commands: I did not learn any new commands for this lab, the only command I used was ping to test connectivity between different PCs.
+
+Problems/Troubleshooting: I did not run into any problems during this lab it felt very straight forward probably due to the fact that we have set up several networks like this in Packet Tracer before.
+
+Lab Questions:
+How did you connect to a router? In the physical tab I dragged the module I wanted from the modules tab and plugged it into an available black rectangle on the interface. This opened up a new ethernet slot where I could connect a device. 
