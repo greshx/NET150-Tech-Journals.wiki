@@ -114,3 +114,14 @@ Problems/Troubleshooting: I did not run into any problems during this lab it fel
 
 Lab Questions:
 How did you connect to a router? In the physical tab I dragged the module I wanted from the modules tab and plugged it into an available black rectangle on the interface. This opened up a new ethernet slot where I could connect a device. 
+
+*Lab 6-3 Classful Subnetting
+-
+Summary: In this lab I set up and configured 3 networks to be able to connect and talk to one another. I learned how to add serial connections to routers and connect them to each other.
+
+Useful commands: To ping a device (send a PDU) quickly and easily from another device in Packet Tracer, simply click on the closed envelope in the top toolbar and then click on the two devices you want to ping. If the PDU is successful it will say so in the bottom right corner of the screen.
+
+Problems/Troubleshooting: I did not initially have my routers set up correctly because I didn't configure their RIP. I figured out what was wrong and then configured them correctly so they all had the same RIP network address. I also made sure each routers serial connections were correct and had IP addresses in the correct range.
+
+Lab Questions:
+To attach a serial connection to a router, go to physical, turn router off, drag and drop bottom left icon into its slot on the interface, turn router back on. Go to the serial connection in config, set clock rate to 64000.
