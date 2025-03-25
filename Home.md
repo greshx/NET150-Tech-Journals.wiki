@@ -125,3 +125,14 @@ Problems/Troubleshooting: I did not initially have my routers set up correctly b
 
 Lab Questions:
 To attach a serial connection to a router, go to physical, turn router off, drag and drop bottom left icon into its slot on the interface, turn router back on. Go to the serial connection in config, set clock rate to 64000.
+
+*Lab 10-1 Rip Lab
+-
+Summary: In this lab I configured routers with several networks to enable RIPv2 and advertise their networks. Then I made sure it was working by observing and inspecting the RIPv2 packets.
+
+Useful Commands: To get to config mode on a router, go to config>rip. To configure the router to advertise its networks using RIPv2, type "router rip", then type "version 2", then specify the networks directly connected to that router, formatting is (example): "network 192.168.30.0", and/or "network 10.10.20.0"
+
+Problems/Troubleshooting: I did not run into any problems during this lab everything went smoothly and I did not have any questions.
+
+Lab Questions:
+To inspect RIP activity, filter for RIP in "edit filters" in simulation mode, then run the simulation.
