@@ -136,3 +136,13 @@ Problems/Troubleshooting: I did not run into any problems during this lab everyt
 
 Lab Questions:
 To inspect RIP activity, filter for RIP in "edit filters" in simulation mode, then run the simulation.
+
+*Lab 10-2 More RIP routes
+-
+Summary: In this lab I Assigned IP and gateway addresses to each router and PC in the file, then I configured RIP routes on routers 1, 2, 3, and 4. I pinged each PC to each other to make sure everything was working. Then I created 2 VLANs on switch 0.
+
+Useful Commands: To easily configure RIP routes on routers, make sure IP addresses and default gateways are correct for each network, then open the router>config>RIP and add each network directly connected to the router to the RIP table.
+
+Problems/Troubleshooting: I ran into trouble configuring my RIP routes because I tried to set them up manually and it was not working. Instead I found a much easier fix which was to use the RIP tab on each router under config.
+
+Lab Questions: There were no lab questions for this lab, and I do not have any questions myself.
