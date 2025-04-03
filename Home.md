@@ -149,10 +149,23 @@ Lab Questions: There were no lab questions for this lab, and I do not have any q
 
 *Lab 11-1 VLANs in Packet Tracer pt. 1
 -
+Summary: In this lab I configured 3 switches with 3 different VLANs and showed that PCs connected to each VLAN could ping another PC on the VLAN, but not a PC on a different VLAN, even if they were connected to the same switch.
+
+Useful Commands: 
+Creating VLANs on a switch: Config>VLAN database>write VLAN number and name, then click add. To add the VLANs to interfaces, select config>interface>in the dropdown menu by VLAN, select chosen VLAN.
+Configuring an interface as an access port: Interfaces will be access ports by default.
+Configuring an interface as a trunk port: To configure an interface as a trunk port, go to config>interface>and choose trunk from the dropdown menu (It will say access initially).
+
+Problems/Troubleshooting: I did not run into any problems during this lab. Everything was straightforward and went smoothly.
+
+Lab Questions: There were no lab questions for this lab, and I do not have any questions myself.
+
+*Lab 11-2 VLANs in Packet Tracer pt.2
+-
 Summary: 
 
 Useful Commands: 
 
-Problems/Troubleshooting: 
+ProblemsTroubleshooting:
 
 Lab Questions: 
