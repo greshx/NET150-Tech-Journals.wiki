@@ -146,3 +146,13 @@ Useful Commands: To easily configure RIP routes on routers, make sure IP address
 Problems/Troubleshooting: I ran into trouble configuring my RIP routes because I tried to set them up manually and it was not working. Instead I found a much easier fix which was to use the RIP tab on each router under config.
 
 Lab Questions: There were no lab questions for this lab, and I do not have any questions myself.
+
+*Lab 11-1 VLANs in Packet Tracer pt. 1
+-
+Summary: 
+
+Useful Commands: 
+
+Problems/Troubleshooting: 
+
+Lab Questions: 
