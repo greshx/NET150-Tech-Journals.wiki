@@ -162,10 +162,10 @@ Lab Questions: There were no lab questions for this lab, and I do not have any q
 
 *Lab 11-2 VLANs in Packet Tracer pt.2
 -
-Summary: 
+Summary: In this lab I implemented router-on-a-stick in packet tracer to configure inter-VLAN routing.
 
-Useful Commands: 
+Useful Commands: I did not learn any new useful commands for this lab.
 
-ProblemsTroubleshooting:
+ProblemsTroubleshooting: I did not run into any problems during this lab.
 
-Lab Questions: 
+Lab Questions: There were no lab questions for this lab, and I do not have any questions myself.
