@@ -169,3 +169,13 @@ Useful Commands: I did not learn any new useful commands for this lab.
 ProblemsTroubleshooting: I did not run into any problems during this lab.
 
 Lab Questions: There were no lab questions for this lab, and I do not have any questions myself.
+
+*Lab 12-1 Building a WLAN in packet tracer
+-
+Summary: In this lab I built a simple and secure Wireless LAN in packet tracer that uses WPA2 for authentication and encryption.
+
+Useful Commands: To configure a wireless router, go to the gui>give it an ip and default gateway. Select the Authentication. To configure a wireless access point. Go to wireless access on the device>select new network>select network on router>advanced settings>WPA2 encryption>click save then click connect to network.
+
+Problems/Troubleshooting: For some reason things did not work the first time I tried to connect the laptops to the router. I restarted the lab and did everything again and that time it worked so I must have messed up a number in an IP somewhere or something.
+
+Lab Questions: There were no lab questions for this lab, and I do not have any questions myself.
